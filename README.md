@@ -24,7 +24,7 @@ My goal is to combine my business experience with technical and analytical skill
 - Inventory Management
 - Negotiation
 - Conflict Resolution
-- Business Operations
+- Retail & Sales Operations
 - Team Leadership
 
 ### Credit & Collections
